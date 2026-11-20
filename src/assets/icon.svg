@@ -1,25 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <title>Close Multiple Tabs</title>
-  <!-- A tab with a close mark cut out, and the dashed outline of the tabs around it that get closed too. -->
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#536dfe"/>
-      <stop offset="1" stop-color="#6a3de8"/>
-    </linearGradient>
-    <mask id="close" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
-      <rect width="512" height="512" fill="#fff"/>
-      <rect x="228" y="210.5" width="116" height="31" transform="rotate(45 286 226)"/>
-      <rect x="228" y="210.5" width="116" height="31" transform="rotate(-45 286 226)"/>
-    </mask>
-  </defs>
-  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
-  <!-- Drawn on a 512 grid, centered and scaled to the 128 canvas. -->
-  <g transform="translate(64 64) scale(0.2875) translate(-256 -256)" fill="#53ff00">
-    <rect x="167" y="107" width="238" height="238" rx="27" mask="url(#close)"/>
-    <rect x="107" y="167" width="29" height="59"/>
-    <rect x="107" y="256" width="29" height="60"/>
-    <path d="M107 346H136V376H166V405H136A29 29 0 0 1 107 376Z"/>
-    <rect x="196" y="376" width="60" height="29"/>
-    <rect x="286" y="376" width="59" height="29"/>
-  </g>
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2038_10)">
+<path d="M100 0H28C12.536 0 0 12.536 0 28V100C0 115.464 12.536 128 28 128H100C115.464 128 128 115.464 128 100V28C128 12.536 115.464 0 100 0Z" fill="url(#paint0_linear_2038_10)"/>
+<mask id="mask0_2038_10" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-10" y="-10" width="148" height="148">
+<path d="M137.6 -9.60001H-9.60001V137.6H137.6V-9.60001Z" fill="white"/>
+<path d="M87.5671 64.015L63.985 40.433L57.683 46.735L81.265 70.3171L87.5671 64.015Z" fill="black"/>
+<path d="M81.265 40.4329L57.683 64.015L63.985 70.317L87.5671 46.735L81.265 40.4329Z" fill="black"/>
+</mask>
+<g mask="url(#mask0_2038_10)">
+<path d="M99.075 21.1625H46.175C41.8879 21.1625 38.4125 24.6379 38.4125 28.925V81.825C38.4125 86.1121 41.8879 89.5875 46.175 89.5875H99.075C103.362 89.5875 106.838 86.1121 106.838 81.825V28.925C106.838 24.6379 103.362 21.1625 99.075 21.1625Z" fill="#53FF00"/>
+</g>
+<path d="M29.5 38.4125H21.1625V55.375H29.5V38.4125Z" fill="#53FF00"/>
+<path d="M29.5 64H21.1625V81.25H29.5V64Z" fill="#53FF00"/>
+<path d="M21.1625 89.875H29.5V98.5H38.125V106.837H29.5C27.2888 106.837 25.1681 105.959 23.6045 104.396C22.0409 102.832 21.1625 100.711 21.1625 98.5V89.875Z" fill="#53FF00"/>
+<path d="M64 98.5H46.75V106.837H64V98.5Z" fill="#53FF00"/>
+<path d="M89.5875 98.5H72.625V106.837H89.5875V98.5Z" fill="#53FF00"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2038_10" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#536DFE"/>
+<stop offset="1" stop-color="#6A3DE8"/>
+</linearGradient>
+<clipPath id="clip0_2038_10">
+<rect width="128" height="128" fill="white"/>
+</clipPath>
+</defs>
 </svg>
